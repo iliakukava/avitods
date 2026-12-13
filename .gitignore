@@ -1,0 +1,12 @@
+data/
+models/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+catboost_info/
+*.cbm
+*.csv
+*.csv.gz
+submission*
